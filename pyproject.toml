@@ -1,0 +1,13 @@
+[project]
+name = "idempotent-tool-executor"
+version = "0.1.0"
+description = "At-most-once tool execution for agent pipelines: idempotency keys, single-flight de-duplication of concurrent calls, retries with backoff and a TTL result cache. Standard library only."
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
